@@ -236,10 +236,6 @@ Right Click → Open with Live Server
 
 ## 📬 Contact
 
-📧 Email: Add Your Email
-
-🔗 LinkedIn: Add Your LinkedIn Profile
-
 💻 GitHub: https://github.com/aqsa-bhutto07
 
 ---
